@@ -78,4 +78,4 @@ This module can be configured at `load-on-join` to lookup a player's IP when the
 Every IP lookup is cached for a short time to improve performance. You can change the duration at `cache-time`. Refer to the [Syntax/Timestamps](/ChatPlugin/ChatPlugin/wiki/Syntax#timestamps) page to find out the timestamp specifiable. Cache cannot be disabled entirely on a multi instance setup, but you can set it to very low values (like 5 seconds), although it is not recommended; values from 5 to 15 minutes should be perfect. Note that this option is different for each server. Usually values on server instances should be higher than the one set in the proxy. Online players' IP lookups are kept loaded until they leave the server.
 
 ## Placeholders
-Every player's IP lookup request has a set of placeholders available which are described [here](https://github.com/ChatPlugin/ChatPlugin/wiki/Placeholders#ip-lookup).
+Every player's IP lookup request has a set of placeholders available which are described [here](/ChatPlugin/ChatPlugin/wiki/Placeholders#ip-lookup).
