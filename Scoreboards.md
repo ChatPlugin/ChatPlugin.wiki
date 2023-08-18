@@ -1,0 +1,5 @@
+- scoreboards/default.yml
+- how to add custom scoreboards
+- scoreboard events
+- & worldguard/other plugins hook
+- performance impact (> featherboard >:) )
