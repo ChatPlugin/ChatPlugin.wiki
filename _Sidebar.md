@@ -46,6 +46,7 @@
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Telegram-integration">Telegram integration</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/TPS">TPS</a>
       <br><strong>Development</strong>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/As-a-dependency">As a dependency</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API">API</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Building">Building</a>
     </td>
