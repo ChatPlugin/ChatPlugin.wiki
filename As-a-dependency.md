@@ -100,3 +100,8 @@ Here, you can choose whether to use `depend` or `softdepend`.
 ```
 
 Here, you can choose whether to specify `true` or `false` at `optional`. In the first case, the plugin will load regardless of ChatPlugin's presence, but will do it after its initialization if present; in the second case it will load only if it is installed.
+
+# Using the API
+To find out the available methods, how to obtain instances, etc., refer to the [API](/ChatPlugin/ChatPlugin/wiki/API) page.
+
+It is possible to browse the latest version's [Javadocs](https://remigio07.me/chatplugin/javadocs) on my website.
