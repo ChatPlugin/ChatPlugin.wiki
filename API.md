@@ -50,40 +50,42 @@ There are three main packages in `me.remigio07_.chatplugin.api`:
 - `server`: features and modules only available on Bukkit/Sponge environments
 - `proxy`: features and modules only available on BungeeCord/Velocity environments
 
-You **must not** interact with the other plugin's implementation's package. For example, calling a method from `server.util.TPSManager` on a Velocity proxy will throw a `ClassNotFoundException` as that class is not even loaded by the class loader. Instead, classes inside of `common` are available and safe to use on both implementations.
+You **must not** interact with the other plugin's implementation's package. For example, calling a method from `server.util.TPSManager` on a Velocity proxy may throw `ClassNotFoundException`s as its classes may not even be loaded by the class loader. Instead, classes inside of `common` are available and safe to use on both implementations.
 
 ### Features availability
-As stated above, some features are not available/do not work the same way on both implementations. They are treated separately (in other wiki's pages), so you should refer to the interested module's page.
+As stated above, some features are not available/do not work the same way on both implementations. They are treated separately, so you should refer to the interested module's wiki page.
 
-Note that even on the server implementation (Bukkit and Sponge environments) not all features are always available: check [this](/ChatPlugin/ChatPlugin/wiki/Features-availability) page to compare the two versions.
+Note that even on the server implementation (Bukkit and Sponge environments) not all features are always available. Every module's wiki page presents a table which signals noteworthy information about its availability.
 
 ---
 
 ## Managers
 Every feature or module in the plugin has its own manager class. For example, IP lookup is handled by the `IPLookupManager` class; to interact with anything you first need to obtain its manager's instance. Every manager implements the interface `ChatPluginManager`, that contains some methods:
-- `load()`: initialize (or reload) the manager; do not call if the manager is loaded already
-- `unload()`: unload the manager and disable its modules
-- `isEnabled()`: check if the manager and its modules are enabled
-- `isReloadable()`: check if the manager will be reloaded on a plugin reload
+- `load()`: initializes the manager; do not call if the manager is already loaded
+- `unload()`: unloads the manager and disables its modules
+- `reload()`: unloads the manager, then loads it again
+- `isEnabled()`: checks if the manager and its modules are enabled
+- `isReloadable()`: checks if the manager will be reloaded on a plugin reload
+- `checkAvailability(boolean)`: checks if the manager may run on the current environment
 
 ### Getting a manager's instance
-Additionally to the methods mentioned above, every manager has a static method `getInstance()` that allows you to obtain the current manager's implementation's instance that you may interact with. Short example:
+Additionally to the methods mentioned above, every (built-in) manager has a static method `getInstance()` that allows you to obtain the current manager's implementation's instance that you may interact with. Short example:
 
 ```java
-import me.remigio07_.chatplugin.api.server.chat.ChatManager;
+import me.remigio07.chatplugin.api.server.chat.ChatManager;
 
 // ...
 
 ChatManager.getInstance();
 ```
 
-...is returning you the active chat manager's implementation's instance.
+...will return you the active chat manager's implementation's instance.
 
 ### Interacting with a manager
 Getting managers' instances is all you need to interact with them. Here is an example on how to globally mute or unmute the chat using `ChatManager`:
 
 ```java
-import me.remigio07_.chatplugin.api.server.chat.ChatManager;
+import me.remigio07.chatplugin.api.server.chat.ChatManager;
 
 // ...
 
@@ -95,75 +97,82 @@ public void setChatMuted(boolean chatMuted) {
 Super easy, isn't it?
 
 ### Managers list
-These lists represents the managers available on the proxy and the server implementations on the plugin. They follow this order when enabled (click one of the spoilers):
+These lists represent the managers available on the proxy and the server implementations on the plugin. They follow this order when enabled (click one of the spoilers):
 
 <details>
-  <summary><strong>Server</strong></summary>
-  <li>LogManager
-  <li>ConfigurationManager
-  <li>TaskManager
-  <li>DatabaseManager
-  <li>IPLookupManager
-  <li>LanguageManager
-  <li>ProxyManager
-  <li>RankManager
-  <li>EventManager
-  <li>IntegrationManager
-  <li>AntiCheatManager
-  <li>VanishManager
-  <li>JoinMessageManager
-  <li>QuitMessageManager
-  <li>SwitchMessageManager
-  <li>JoinTitleManager
-  <li>MoTDManager
-  <li>SuggestedVersionManager
-  <li>PlayerManager
-  <li>BanManager
-  <li>BanwaveManager
-  <li>WarningManager
-  <li>KickManager
-  <li>MuteManager
-  <li>PlaceholderManager
-  <li>TPSManager
-  <li>PingManager
-  <li>ChatManager
-  <li>StaffChatManager
-  <li>HoverInfoManager
-  <li>AntiSpamManager
-  <li>FormattedChatManager
-  <li>InstantEmojisManager
-  <li>PlayerPingManager
-  <li>ScoreboardManager
-  <li>TablistManager
-  <li>BossbarManager
-  <li>ActionbarManager
-  <li>AdManager
-  <li>F3ServerNameManager
-  <li>GUIManager
-  <li>DiscordIntegrationManager
-  <li>TelegramIntegrationManager
+  <summary><strong>Server (Bukkit/Sponge) environments</strong></summary>
+
+  <ol>
+    <li>LogManager</li>
+    <li>ConfigurationManager</li>
+    <li>TaskManager</li>
+    <li>DatabaseManager</li>
+    <li>IPLookupManager</li>
+    <li>LanguageManager</li>
+    <li>ProxyManager</li>
+    <li>RankManager</li>
+    <li>EventManager</li>
+    <li>IntegrationManager</li>
+    <li>AntiCheatManager</li>
+    <li>VanishManager</li>
+    <li>JoinMessageManager</li>
+    <li>QuitMessageManager</li>
+    <li>SwitchMessageManager</li>
+    <li>JoinTitleManager</li>
+    <li>MoTDManager</li>
+    <li>SuggestedVersionManager</li>
+    <li>PlayerManager</li>
+    <li>BanManager</li>
+    <li>BanwaveManager</li>
+    <li>WarningManager</li>
+    <li>KickManager</li>
+    <li>MuteManager</li>
+    <li>PlaceholderManager</li>
+    <li>TPSManager</li>
+    <li>PingManager</li>
+    <li>ChatManager</li>
+    <li>StaffChatManager</li>
+    <li>HoverInfoManager</li>
+    <li>AntiSpamManager</li>
+    <li>FormattedChatManager</li>
+    <li>InstantEmojisManager</li>
+    <li>PlayerPingManager</li>
+    <li>ScoreboardManager</li>
+    <li>TablistManager</li>
+    <li>BossbarManager</li>
+    <li>ActionbarManager</li>
+    <li>AdManager</li>
+    <li>F3ServerNameManager</li>
+    <li>GUIManager</li>
+    <li>DiscordIntegrationManager</li>
+    <li>TelegramIntegrationManager</li>
+  </ol>
 </details>
 
 <details>
-  <summary><strong>Proxy (TODO: fix)</strong></summary>
-  <li>LogManager
-  <li>ConfigurationManager
-  <li>TaskManager
-  <li>DatabaseManager
-  <li>ProxymessageManager
-  <li>IPLookupManager
-  <li>PlayerManager
-  <li>BanManager
-  <li>BanwaveManager
-  <li>WarningManager
-  <li>KickManager
-  <li>MuteManager
-  <li>EventManager
-  <li>ServerRefreshManager
-  <li>DiscordIntegrationManager
-  <li>TelegramIntegrationManager
+  <summary><strong>Proxy (BungeeCord/Velocity) environments</strong></summary>
+  
+  <ol>
+    <li>[LogManager]()</li>
+    <li>[ConfigurationManager]()</li>
+    <li>[TaskManager]()</li>
+    <li>[StorageManager]()</li>
+    <li>[IPLookupManager]([IPLookupMana](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/ip_lookup/IPLookupManager.html)</li>
+    <li>[ProxyMessageManager]()</li>
+    <li>[PlayerManager]()</li>
+    <li>[`BanManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/BanManager.html)</li>
+    <li>[`BanwaveManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/banwave/BanwaveManager.html)</li>
+    <li>[WarningManager]()</li>
+    <li>[KickManager]()</li>
+    <li>[MuteManager]()</li>
+    <li>[EventManager]()</li>
+    <li>[IntegrationManager]()</li>
+    <li>[MoTDManager]()</li>
+    <li>[DiscordIntegrationManager]()</li>
+    <li>[TelegramIntegrationManager]()</li>
+  </ol>
 </details>
-
+------------------------------------------------------------------- HERE
 ### Adding a custom manager
 It is possible to add custom managers to the plugin to add new features through other plugins. To do it, create your manager's class and simply obtain the current instance of `ChatPluginManagers` to add it to the loaded managers map. Note that it must implement the interface `ChatPluginManager`. Here's an example:
 
