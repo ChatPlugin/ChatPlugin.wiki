@@ -102,57 +102,59 @@ These lists represent the managers available on the proxy and the server impleme
 <details>
   <summary><strong>Server (Bukkit/Sponge) environments</strong></summary>
   
-  <ol>
-    <li>LogManager</li>
-    <li>ConfigurationManager</li>
-    <li>TaskManager</li>
-    <li>DatabaseManager</li>
-    <li>IPLookupManager</li>
-    <li>LanguageManager</li>
-    <li>ProxyManager</li>
-    <li>RankManager</li>
-    <li>EventManager</li>
-    <li>IntegrationManager</li>
-    <li>AntiCheatManager</li>
-    <li>VanishManager</li>
-    <li>JoinMessageManager</li>
-    <li>QuitMessageManager</li>
-    <li>SwitchMessageManager</li>
-    <li>JoinTitleManager</li>
-    <li>MoTDManager</li>
-    <li>SuggestedVersionManager</li>
-    <li>PlayerManager</li>
-    <li>BanManager</li>
-    <li>BanwaveManager</li>
-    <li>WarningManager</li>
-    <li>KickManager</li>
-    <li>MuteManager</li>
-    <li>PlaceholderManager</li>
-    <li>TPSManager</li>
-    <li>PingManager</li>
-    <li>ChatManager</li>
-    <li>StaffChatManager</li>
-    <li>HoverInfoManager</li>
-    <li>AntiSpamManager</li>
-    <li>FormattedChatManager</li>
-    <li>InstantEmojisManager</li>
-    <li>PlayerPingManager</li>
-    <li>ScoreboardManager</li>
-    <li>TablistManager</li>
-    <li>BossbarManager</li>
-    <li>ActionbarManager</li>
-    <li>AdManager</li>
-    <li>F3ServerNameManager</li>
-    <li>GUIManager</li>
-    <li>DiscordIntegrationManager</li>
-    <li>TelegramIntegrationManager</li>
-  </ol>
+  1. [`LogManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/LogManager.html)
+  2. [`ConfigurationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/storage/configuration/ConfigurationManager.html)
+  3. [`TaskManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/TaskManager.html)
+  4. [`StorageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/storage/StorageManager.html)
+  5. [`ProxyManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/util/manager/ProxyManager.html)
+  6. [`IPLookupManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/ip_lookup/IPLookupManager.html)
+  7. [`LanguageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/language/LanguageManager.html)
+  8. [`RankManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/rank/RankManager.html)
+  9. [`EventManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/event/EventManager.html)
+  10. [`IntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/integration/IntegrationManager.html)
+  11. [`AnticheatManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/integration/anticheat/AnticheatManager.html)
+  12. [`VanishManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/util/manager/VanishManager.html)
+  13. [`JoinMessageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/JoinMessageManager.html)
+  14. [`QuitMessageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/QuitMessageManager.html)
+  15. [`SwitchMessageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/SwitchMessageManager.html)
+  16. [`JoinTitleManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/JoinTitleManager.html)
+  17. [`WelcomeMessageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/WelcomeMessageManager.html)
+  18. [`AccountCheckManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/AccountCheckManager.html)
+  19. [`PlayerManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/player/PlayerManager.html)
+  20. [`BanManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/BanManager.html)
+  21. [`BanwaveManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/banwave/BanwaveManager.html)
+  22. [`WarningManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/kick/KickManager.html)
+  23. [`KickManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/kick/KickManager.html)
+  24. [`MuteManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/mute/MuteManager.html)
+  25. [`PlaceholderManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/util/manager/PlaceholderManager.html)
+  26. [`SuggestedVersionManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/join_quit/SuggestedVersionManager.html)
+  27. [`TPSManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/util/manager/TPSManager.html)
+  28. [`PingManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/util/manager/PingManager.html)
+  29. [`ChatManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/ChatManager.html)
+  30. [`FormattedChatManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/FormattedChatManager.html)
+  31. [`AntispamManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/antispam/AntispamManager.html)
+  32. [`PlayerPingManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/PlayerPingManager.html)
+  33. [`HoverInfoManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/HoverInfoManager.html)
+  34. [`InstantEmojisManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/InstantEmojisManager.html)
+  35. [`StaffChatManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/StaffChatManager.html)
+  36. [`ChatLogManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/chat/log/ChatLogManager.html)
+  37. [`ScoreboardManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/scoreboard/ScoreboardManager.html)
+  38. [`TablistManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/tablist/TablistManager.html)
+  39. [`CustomSuffixManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/tablist/custom_suffix/CustomSuffixManager.html)
+  40. [`BossbarManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/bossbar/BossbarManager.html)
+  41. [`ActionbarManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/actionbar/ActionbarManager.html)
+  42. [`AdManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/ad/AdManager.html)
+  43. [`F3ServerNameManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/f3servername/F3ServerNameManager.html)
+  44. [`GUIManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/server/gui/GUIManager.html)
+  45. [`MoTDManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/motd/MoTDManager.html)
+  46. [`DiscordIntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/discord/DiscordIntegrationManager.html)
+  47. [`TelegramIntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/telegram/TelegramIntegrationManager.html)
 </details>
 
 <details>
   <summary><strong>Proxy (BungeeCord/Velocity) environments</strong></summary>
   
-  1. [`LogManager`](XD)
+  1. [`LogManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/LogManager.html)
   2. [`ConfigurationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/storage/configuration/ConfigurationManager.html)
   3. [`TaskManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/TaskManager.html)
   4. [`StorageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/storage/StorageManager.html)
