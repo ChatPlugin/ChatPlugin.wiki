@@ -3,27 +3,27 @@
 ChatPlugin comes with a rich and complete API available since version 1.8.0. The possibilities are endless: from sending a simple message translated in a player's language to creating custom interactive scoreboards that update automatically. Keep reading to discover how to do that.
 
 ## Index
-[Introduction](/ChatPlugin/ChatPlugin/wiki/Developer-API#introduction)\
-&nbsp; &nbsp; &nbsp; [Package organization](/ChatPlugin/ChatPlugin/wiki/Developer-API#package-organization)\
-&nbsp; &nbsp; &nbsp; [Features availability](/ChatPlugin/ChatPlugin/wiki/Developer-API#features-availability)
+[Introduction](/ChatPlugin/ChatPlugin/wiki/API#introduction)\
+&nbsp; &nbsp; &nbsp; [Package organization](/ChatPlugin/ChatPlugin/wiki/API#package-organization)\
+&nbsp; &nbsp; &nbsp; [Features availability](/ChatPlugin/ChatPlugin/wiki/API#features-availability)
 
-[Managers](/ChatPlugin/ChatPlugin/wiki/Developer-API#managers)\
-&nbsp; &nbsp; &nbsp; [Getting a manager's instance](/ChatPlugin/ChatPlugin/wiki/Developer-API#getting-a-managers-instance)\
-&nbsp; &nbsp; &nbsp; [Interacting with a manager](/ChatPlugin/ChatPlugin/wiki/Developer-API#interacting-with-a-manager)\
-&nbsp; &nbsp; &nbsp; [Managers list](/ChatPlugin/ChatPlugin/wiki/Developer-API#managers-list)\
-&nbsp; &nbsp; &nbsp; [Adding a custom manager](/ChatPlugin/ChatPlugin/wiki/Developer-API#adding-a-custom-manager)
+[Managers](/ChatPlugin/ChatPlugin/wiki/API#managers)\
+&nbsp; &nbsp; &nbsp; [Getting a manager's instance](/ChatPlugin/ChatPlugin/wiki/API#getting-a-managers-instance)\
+&nbsp; &nbsp; &nbsp; [Interacting with a manager](/ChatPlugin/ChatPlugin/wiki/API#interacting-with-a-manager)\
+&nbsp; &nbsp; &nbsp; [Managers list](/ChatPlugin/ChatPlugin/wiki/API#managers-list)\
+&nbsp; &nbsp; &nbsp; [Adding a custom manager](/ChatPlugin/ChatPlugin/wiki/API#adding-a-custom-manager)
 
-[Events](/ChatPlugin/ChatPlugin/wiki/Developer-API#events)\
-&nbsp; &nbsp; &nbsp; [Listening to events](/ChatPlugin/ChatPlugin/wiki/Developer-API#listening-to-events)\
-&nbsp; &nbsp; &nbsp; [ChatPluginReloadEvent](/ChatPlugin/ChatPlugin/wiki/Developer-API#chatpluginreloadevent)
+[Events](/ChatPlugin/ChatPlugin/wiki/API#events)\
+&nbsp; &nbsp; &nbsp; [Listening to events](/ChatPlugin/ChatPlugin/wiki/API#listening-to-events)\
+&nbsp; &nbsp; &nbsp; [ChatPluginReloadEvent](/ChatPlugin/ChatPlugin/wiki/API#chatpluginreloadevent)
 
 
-[Custom configurations](/ChatPlugin/ChatPlugin/wiki/Developer-API#custom-configurations)\
-&nbsp; &nbsp; &nbsp; [Loading and saving a configuration](/ChatPlugin/ChatPlugin/wiki/Developer-API#loading-and-saving-a-configuration)
+[Custom configurations](/ChatPlugin/ChatPlugin/wiki/API#custom-configurations)\
+&nbsp; &nbsp; &nbsp; [Loading and saving a configuration](/ChatPlugin/ChatPlugin/wiki/API#loading-and-saving-a-configuration)
 
-[Custom GUIs](/ChatPlugin/ChatPlugin/wiki/Developer-API#custom-guis)\
-&nbsp; &nbsp; &nbsp; [GUI types](/ChatPlugin/ChatPlugin/wiki/Developer-API#gui-types)\
-&nbsp; &nbsp; &nbsp; [Loading a GUI](/ChatPlugin/ChatPlugin/wiki/Developer-API#loading-a-gui)
+[Custom GUIs](/ChatPlugin/ChatPlugin/wiki/API#custom-guis)\
+&nbsp; &nbsp; &nbsp; [GUI types](/ChatPlugin/ChatPlugin/wiki/API#gui-types)\
+&nbsp; &nbsp; &nbsp; [Loading a GUI](/ChatPlugin/ChatPlugin/wiki/API#loading-a-gui)
 
 [Plugin messages]()\
 &nbsp; &nbsp; &nbsp; [Sending/receiving a plugin message]()\
