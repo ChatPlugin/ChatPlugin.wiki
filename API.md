@@ -152,13 +152,13 @@ These lists represent the managers available on the proxy and the server impleme
 <details>
   <summary><strong>Proxy (BungeeCord/Velocity) environments</strong></summary>
   
-  1. [`LogManager`]()
-  2. [`ConfigurationManager`]()
-  3. [`TaskManager`]()
-  4. [`StorageManager`]()
+  1. [`LogManager`](XD)
+  2. [`ConfigurationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/storage/configuration/ConfigurationManager.html)
+  3. [`TaskManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/TaskManager.html)
+  4. [`StorageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/storage/StorageManager.html)
   5. [`IPLookupManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/ip_lookup/IPLookupManager.html)
-  6. [`ProxyMessageManager`]()
-  7. [`PlayerManager`]()
+  6. [`ProxyMessageManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/proxy/util/manager/ProxyMessageManager.html)
+  7. [`PlayerManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/player/PlayerManager.html)
   8. [`BanManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/BanManager.html)
   9. [`BanwaveManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/banwave/BanwaveManager.html)
   10. [`WarningManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/kick/KickManager.html)
