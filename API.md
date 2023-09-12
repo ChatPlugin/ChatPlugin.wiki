@@ -101,7 +101,7 @@ These lists represent the managers available on the proxy and the server impleme
 
 <details>
   <summary><strong>Server (Bukkit/Sponge) environments</strong></summary>
-
+  
   <ol>
     <li>LogManager</li>
     <li>ConfigurationManager</li>
@@ -152,25 +152,23 @@ These lists represent the managers available on the proxy and the server impleme
 <details>
   <summary><strong>Proxy (BungeeCord/Velocity) environments</strong></summary>
   
-  <ol>
-    <li>[LogManager]()</li>
-    <li>[ConfigurationManager]()</li>
-    <li>[TaskManager]()</li>
-    <li>[StorageManager]()</li>
-    <li>[IPLookupManager]([IPLookupMana](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/ip_lookup/IPLookupManager.html)</li>
-    <li>[ProxyMessageManager]()</li>
-    <li>[PlayerManager]()</li>
-    <li>[`BanManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/BanManager.html)</li>
-    <li>[`BanwaveManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/banwave/BanwaveManager.html)</li>
-    <li>[WarningManager]()</li>
-    <li>[KickManager]()</li>
-    <li>[MuteManager]()</li>
-    <li>[EventManager]()</li>
-    <li>[IntegrationManager]()</li>
-    <li>[MoTDManager]()</li>
-    <li>[DiscordIntegrationManager]()</li>
-    <li>[TelegramIntegrationManager]()</li>
-  </ol>
+  1. [`LogManager`]()
+  2. [`ConfigurationManager`]()
+  3. [`TaskManager`]()
+  4. [`StorageManager`]()
+  5. [`IPLookupManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/ip_lookup/IPLookupManager.html)
+  6. [`ProxyMessageManager`]()
+  7. [`PlayerManager`]()
+  8. [`BanManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/BanManager.html)
+  9. [`BanwaveManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/ban/banwave/BanwaveManager.html)
+  10. [`WarningManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/kick/KickManager.html)
+  11. [`KickManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/kick/KickManager.html)
+  12. [`MuteManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/punishment/mute/MuteManager.html)
+  13. [`EventManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/event/EventManager.html)
+  14. [`IntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/integration/IntegrationManager.html)
+  15. [`MoTDManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/motd/MoTDManager.html)
+  16. [`DiscordIntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/discord/DiscordIntegrationManager.html)
+  17. [`TelegramIntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/telegram/TelegramIntegrationManager.html)
 </details>
 ------------------------------------------------------------------- HERE
 ### Adding a custom manager
