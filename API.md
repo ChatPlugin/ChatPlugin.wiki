@@ -2,6 +2,27 @@
 
 ChatPlugin comes with a rich and complete API available since version 1.8.0. The possibilities are endless: from sending a simple message translated in a player's language to creating custom interactive scoreboards that update automatically. Keep reading to discover how to do that.
 
+
+<table>
+  <tr>
+    <td>
+      <strong>Introduction</strong> LINK HERE
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API#package-organization">Package organization</a>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API#features-availability">Features availability</a>
+      <br><strong>Managers</strong>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Actionbars">Getting a manager's instance</a>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Ads">Interacting with a manager</a>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Bossbars">Managers list</a>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Discord-integration">Adding a custom manager</a>
+      <br><strong>Events</strong>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API">Listening to events</a>
+        <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Building">Plugin reload event</a>
+    </td>
+  </tr>
+</table>
+
+
+
 ## Index
 [Introduction](/ChatPlugin/ChatPlugin/wiki/API#introduction)\
 &nbsp; &nbsp; &nbsp; [Package organization](/ChatPlugin/ChatPlugin/wiki/API#package-organization)\
