@@ -45,7 +45,7 @@ As you may have read [here](/ChatPlugin/ChatPlugin/tree/main/ChatPluginLoader#re
 As always, feel free to suggest new features and additions through our [Discord server](https://discord.gg/CPtysXTfQg) or here on GitHub.
 
 ### Package organization
-There are three main packages in `me.remigio07_.chatplugin.api`:
+There are three main packages in `me.remigio07.chatplugin.api`:
 - `common`: contains code that run on both the server and the proxy implementations
 - `server`: features and modules only available on Bukkit/Sponge environments
 - `proxy`: features and modules only available on BungeeCord/Velocity environments
@@ -61,12 +61,12 @@ Note that even on the server implementation (Bukkit and Sponge environments) not
 
 ## Managers
 Every feature or module in the plugin has its own manager class. For example, IP lookup is handled by the `IPLookupManager` class; to interact with anything you first need to obtain its manager's instance. Every manager implements the interface `ChatPluginManager`, that contains some methods:
-- `load()`: initializes the manager; do not call if the manager is already loaded
-- `unload()`: unloads the manager and disables its modules
-- `reload()`: unloads the manager, then loads it again
-- `isEnabled()`: checks if the manager and its modules are enabled
-- `isReloadable()`: checks if the manager will be reloaded on a plugin reload
-- `checkAvailability(boolean)`: checks if the manager may run on the current environment
+- [`load()`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManager.html#load--): initializes the manager; do not call if the manager is already loaded
+- `[unload()`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManager.html#unload--): unloads the manager and disables its modules
+- `[reload()`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManager.html#reload--): unloads the manager, then loads it again
+- `[isEnabled()`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManager.html#isEnabled--): checks if the manager and its modules are enabled
+- `[isReloadable()`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManager.html#isReloadable--): checks if the manager will be reloaded on a plugin reload
+- `[checkAvailability(boolean)`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManager.html#checkAvailability-boolean-): checks if the manager may run on the current environment
 
 ### Getting a manager's instance
 Additionally to the methods mentioned above, every (built-in) manager has a static method `getInstance()` that allows you to obtain the current manager's implementation's instance that you may interact with. Short example:
@@ -172,15 +172,15 @@ These lists represent the managers available on the proxy and the server impleme
   16. [`DiscordIntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/discord/DiscordIntegrationManager.html)
   17. [`TelegramIntegrationManager`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/telegram/TelegramIntegrationManager.html)
 </details>
-------------------------------------------------------------------- HERE
+
 ### Adding a custom manager
-It is possible to add custom managers to the plugin to add new features through other plugins. To do it, create your manager's class and simply obtain the current instance of `ChatPluginManagers` to add it to the loaded managers map. Note that it must implement the interface `ChatPluginManager`. Here's an example:
+It is possible to add custom managers to the plugin to add new features through other plugins. To do it, create your manager's class and simply obtain the current instance of [`ChatPluginManagers`](https://remigio07.me/chatplugin/javadocs/me/remigio07/chatplugin/api/common/util/manager/ChatPluginManagers.html to add it to the loaded managers' map. Note that it must implement the interface `ChatPluginManager` and override `load()` and `isEnabled()`. Here's an example:
 
 ```java
-package me.remigio07_.chatplugin.example;
+package me.remigio07.chatplugin.example;
 
-import me.remigio07_.chatplugin.api.common.util.manager.ChatPluginManager;
-import me.remigio07_.chatplugin.api.common.util.manager.ChatPluginManagerException;
+import me.remigio07.chatplugin.api.common.util.manager.ChatPluginManager;
+import me.remigio07.chatplugin.api.common.util.manager.ChatPluginManagerException;
 
 public class CustomChatPluginManager implements ChatPluginManager {
 
@@ -209,7 +209,7 @@ public class CustomChatPluginManager implements ChatPluginManager {
 Then, add it to the loaded managers and load it:
 
 ```java
-import me.remigio07_.chatplugin.api.common.util.manager.ChatPluginManagers;
+import me.remigio07.chatplugin.api.common.util.manager.ChatPluginManagers;
 
 // ...
 
