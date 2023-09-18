@@ -6,15 +6,15 @@ ChatPlugin comes with a rich and complete API available since version 1.8.0. The
 <table>
   <tr>
     <td>
-      <strong>Introduction</strong> LINK HERE
+      <a href="/ChatPlugin/ChatPlugin/wiki/API#introduction"><strong>Introduction</strong></a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API#package-organization">Package organization</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API#features-availability">Features availability</a>
-      <br><strong>Managers</strong>
+      <br><a href="/ChatPlugin/ChatPlugin/wiki/API#managers"><strong>Managers</strong></a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Actionbars">Getting a manager's instance</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Ads">Interacting with a manager</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Bossbars">Managers list</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Discord-integration">Adding a custom manager</a>
-      <br><strong>Events</strong>
+      <br><a href="/ChatPlugin/ChatPlugin/wiki/API#events"><strong>Events</strong></a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/API">Listening to events</a>
         <br>&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Building">Plugin reload event</a>
     </td>
