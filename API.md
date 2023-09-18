@@ -2,7 +2,6 @@
 
 ChatPlugin comes with a rich and complete API available since version 1.8.0. The possibilities are endless: from sending a simple message translated in a player's language to creating custom interactive scoreboards that update automatically. Keep reading to discover how to do that.
 
-
 <table>
   <tr>
     <td>
@@ -20,43 +19,6 @@ ChatPlugin comes with a rich and complete API available since version 1.8.0. The
     </td>
   </tr>
 </table>
-
-
-
-## Index
-[Introduction](/ChatPlugin/ChatPlugin/wiki/API#introduction)\
-&nbsp; &nbsp; &nbsp; [Package organization](/ChatPlugin/ChatPlugin/wiki/API#package-organization)\
-&nbsp; &nbsp; &nbsp; [Features availability](/ChatPlugin/ChatPlugin/wiki/API#features-availability)
-
-[Managers](/ChatPlugin/ChatPlugin/wiki/API#managers)\
-&nbsp; &nbsp; &nbsp; [Getting a manager's instance](/ChatPlugin/ChatPlugin/wiki/API#getting-a-managers-instance)\
-&nbsp; &nbsp; &nbsp; [Interacting with a manager](/ChatPlugin/ChatPlugin/wiki/API#interacting-with-a-manager)\
-&nbsp; &nbsp; &nbsp; [Managers list](/ChatPlugin/ChatPlugin/wiki/API#managers-list)\
-&nbsp; &nbsp; &nbsp; [Adding a custom manager](/ChatPlugin/ChatPlugin/wiki/API#adding-a-custom-manager)
-
-[Events](/ChatPlugin/ChatPlugin/wiki/API#events)\
-&nbsp; &nbsp; &nbsp; [Listening to events](/ChatPlugin/ChatPlugin/wiki/API#listening-to-events)\
-&nbsp; &nbsp; &nbsp; [ChatPluginReloadEvent](/ChatPlugin/ChatPlugin/wiki/API#chatpluginreloadevent)
-
-
-[Custom configurations](/ChatPlugin/ChatPlugin/wiki/API#custom-configurations)\
-&nbsp; &nbsp; &nbsp; [Loading and saving a configuration](/ChatPlugin/ChatPlugin/wiki/API#loading-and-saving-a-configuration)
-
-[Custom GUIs](/ChatPlugin/ChatPlugin/wiki/API#custom-guis)\
-&nbsp; &nbsp; &nbsp; [GUI types](/ChatPlugin/ChatPlugin/wiki/API#gui-types)\
-&nbsp; &nbsp; &nbsp; [Loading a GUI](/ChatPlugin/ChatPlugin/wiki/API#loading-a-gui)
-
-[Plugin messages]()\
-&nbsp; &nbsp; &nbsp; [Sending/receiving a plugin message]()\
-&nbsp; &nbsp; &nbsp; [Plugin messages list]()
-
-[Discord integration]()\
-&nbsp; &nbsp; &nbsp; [JDA's libraries]()\
-&nbsp; &nbsp; &nbsp; [Interacting with the bot]()
-
-[Telegram integration (WIP)]()\
-&nbsp; &nbsp; &nbsp; [Telegram Bots' libraries]()\
-&nbsp; &nbsp; &nbsp; [Interacting with the bot]()
 
 ---
 
@@ -209,14 +171,12 @@ public class CustomChatPluginManager implements ChatPluginManager {
 	
 	@Override
 	public void load() throws ChatPluginManagerException {
-		enabled = true;
-	// load the manager
+		enabled = true; // load the manager
 	}
 	
 	@Override
 	public void unload() throws ChatPluginManagerException {
-		enabled = false;
-		// unload the manager
+		enabled = false; // unload the manager
 	}
 	
 	@Override
@@ -245,3 +205,10 @@ Now the manager will reload automatically along with the plugin, unless you over
 
 ## Events
 ChatPlugin offers a lot of custom events through the ones you can interact with it and customize their outcome.
+
+### Listening to events
+
+TODO
+
+### Plugin reload event
+
