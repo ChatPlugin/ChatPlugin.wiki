@@ -171,12 +171,14 @@ public class CustomChatPluginManager implements ChatPluginManager {
 	
 	@Override
 	public void load() throws ChatPluginManagerException {
-		enabled = true; // load the manager
+		enabled = true;
+		// additional code to load the manager
 	}
 	
 	@Override
 	public void unload() throws ChatPluginManagerException {
-		enabled = false; // unload the manager
+		enabled = false;
+		// additional code to unload the manager
 	}
 	
 	@Override
