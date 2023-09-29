@@ -29,6 +29,8 @@ This module is obviously one of the most important and it offers a complete solu
       <br>&emsp;<a href="#formatted-chat">Formatted chat</a>
       <br>&emsp;<a href="#antispam">Antispam</a>
       <br>&emsp;<a href="#player-ping">Player ping</a>
+      <br>&emsp;<a href="#player-ping">Private messages</a>
+      <br>&emsp;<a href="#player-ping">Player ignore</a>
       <br>&emsp;<a href="#hover-info">Hover info</a>
       <br>&emsp;<a href="#instant-emojis">Instant emojis</a>
       <br>&emsp;<a href="#staff-chat">Staff chat</a>
@@ -106,6 +108,31 @@ This module is obviously one of the most important and it offers a complete solu
         id: ENTITY_EXPERIENCE_ORB_PICKUP
         volume: 1.0
         pitch: 1.0
+    private-messages:
+      enabled: true
+      format:
+        sent:
+          chat: '&7«&8[&b✎&8] &fYou &e-> &f{recipient}&7» &f'
+          terminal: '&7<&8[&b&lPM&8] &fYou &e-> &f{recipient}&7> &f'
+        received:
+          chat: '&7«&8[&b✎&8] &f{sender} &e-> &fYou&7» &f'
+          terminal: '&7<&8[&b&lPM&8] &f{sender} &e-> &fYou&7> &f'
+        socialspy:
+          chat: '&7«&8[&4&lSS&8] &f{sender} &e-> &f{recipient}&7» &f'
+          terminal: '&7<&8[&4&lSS&8] &f{sender} &e-> &f{recipient}&7> &f'
+      sound:
+        enabled: true
+        id: ENTITY_EXPERIENCE_ORB_PICKUP
+        volume: 1.0
+        pitch: 1.0
+      bypass-antispam-checks:
+      - CAPS
+      - FLOOD
+      - SPAM
+      - SWEAR
+      socialspy-on-join-enabled: true
+    player-ignore:
+      enabled: true
     hover-info:
       enabled: true
       rank:
@@ -365,12 +392,106 @@ chat:
       id: ENTITY_EXPERIENCE_ORB_PICKUP # the sound that pings will produce
       volume: 1.0 # the sound's volume [0 - 1]
       pitch: 1.0 # the sound's pitch [0 - 2]
-  # ...hover info's settings...
+  # ...private messages' settings...
 ```
 
 Refer to the [Syntax/Recognized IDs](/ChatPlugin/ChatPlugin/wiki/Syntax#recognized-ids) page to find out the sound IDs specifiable at `sound.id`.
 
 When pinged, players will receive the message specified at `chat.pinged` in their language's messages' file.
+
+# Private messages
+<table>
+  <tr>
+    <th colspan="2"><strong>Module info</strong></th>
+  </tr>
+  <tr>
+    <td>Configuration</td>
+    <td align="center"><code>chat.private-messages</code> in <code>chat.yml</code></td>
+  </tr>
+  <tr>
+    <td>Support</td>
+    <td align="center">1.8+</td>
+  </tr>
+  <tr>
+    <td>Free version</td>
+    <td align="center">✔</td>
+  </tr>
+  <tr>
+    <td>Proxy-configurable</td>
+    <td align="center">❌</td>
+  </tr>
+</table>
+
+This module allows players and the console to send private messages to other players. Every message is logged and it is possible to read them using the socialspy mode.
+
+## Setup
+The following snippet of code represents and explains the private messages' configuration.
+
+```yaml
+chat:
+  # ...player ping's settings...
+  private-messages:
+    enabled: true # whether to enable or disable this module
+    format:
+      sent:
+        chat: '&7«&8[&b✎&8] &fYou &e-> &f{recipient}&7» &f' # format displayed in chat for sent messages
+        terminal: '&7<&8[&b&lPM&8] &fYou &e-> &f{recipient}&7> &f' # format displayed in the console's terminal for sent messages
+      received:
+        chat: '&7«&8[&b✎&8] &f{sender} &e-> &fYou&7» &f' # format displayed in chat for received messages
+        terminal: '&7<&8[&b&lPM&8] &f{sender} &e-> &fYou&7> &f' # format displayed in the console's terminal for received messages
+      socialspy:
+        chat: '&7«&8[&4&lSS&8] &f{sender} &e-> &f{recipient}&7» &f' # format displayed in chat for the socialspy mode
+        terminal: '&7<&8[&4&lSS&8] &f{sender} &e-> &f{recipient}&7> &f' # format displayed in the console's terminal for the socialspy mode
+    sound:
+      enabled: true # whether players should hear a sound when receiving a private message
+      id: ENTITY_EXPERIENCE_ORB_PICKUP # the sound that private messages will produce
+      volume: 1.0 # the sound's volume [0 - 1]
+      pitch: 1.0 # the sound's pitch [0 - 2]
+    bypass-antispam-checks: # antispam's checks to bypass when checking the messages
+    - CAPS
+    - FLOOD
+    - SPAM
+    - SWEAR
+    socialspy-on-join-enabled: true # whether to enable the socialspy mode on join for Staff members
+  # ...player ignore's settings...
+```
+
+Refer to the [Syntax/Recognized IDs](/ChatPlugin/ChatPlugin/wiki/Syntax#recognized-ids) page to find out the sound IDs specifiable at `sound.id`.
+
+
+## Commands
+
+### `/whisper` command
+
+### `/reply` command
+
+### `/socialspy` command
+
+
+# Player ignore
+<table>
+  <tr>
+    <th colspan="2"><strong>Module info</strong></th>
+  </tr>
+  <tr>
+    <td>Configuration</td>
+    <td align="center"><code>chat.player-ignore</code> in <code>chat.yml</code></td>
+  </tr>
+  <tr>
+    <td>Support</td>
+    <td align="center">1.8+</td>
+  </tr>
+  <tr>
+    <td>Free version</td>
+    <td align="center">✔</td>
+  </tr>
+  <tr>
+    <td>Proxy-configurable</td>
+    <td align="center">❌</td>
+  </tr>
+</table>
+
+TODO
 
 # Hover info
 <table>
@@ -383,7 +504,7 @@ When pinged, players will receive the message specified at `chat.pinged` in thei
   </tr>
   <tr>
     <td>Support</td>
-    <td align="center">Spigot: 1.8+<sup>[1]</sup><br>Sponge: 1.8+</td>
+    <td align="center">1.8</td>
   </tr>
   <tr>
     <td>Free version</td>
@@ -395,8 +516,6 @@ When pinged, players will receive the message specified at `chat.pinged` in thei
   </tr>
 </table>
 
-<sup>[1]</sup>: Spigot (or a fork) required
-
 This module displays custom text when players hover messages sent in the chat. It can also make them execute a specific action if they click them:
 
 ![Hover info example](https://i.imgur.com/fGFoxk4.png)
@@ -406,7 +525,7 @@ The following snippet of code represents and explains the hover info's configura
 
 ```yaml
 chat:
-  # ...player ping's settings...
+  # ...player ignore's settings...
   hover-info:
     enabled: true # whether to enable or disable this module
     rank:
@@ -567,6 +686,15 @@ chat:
 
 Just like for the other modules, you have to specify which placeholder types you wish to use. Refer to the [Placeholders](/ChatPlugin/ChatPlugin/wiki/Placeholders) page for more info.
 
+## `/staffchat` command
+The `/staffchat [message]` command allows Staff members to communicate with each other across the server:
+
+![/staffchat example](https://i.imgur.com/HbZms1J.png)
+
+Its messages are configurable at `commands.staffchat` in the messages' files.
+
+Refer to the [Commands/Admin](/ChatPlugin/ChatPlugin/wiki/Commands#admin) page for more info.
+
 # Chat log
 <table>
   <tr>
@@ -607,7 +735,7 @@ chat:
 Refer to the [Syntax/Timestamps](/ChatPlugin/ChatPlugin/wiki/Syntax#timestamps) page to find out the timestamp specifiable at `messages-auto-cleaner-period`.
 
 ## `/chatlog` command
-The `/chatlog <player> <time> [text]` command allows Staff members to look up messages that contain certain text sent by a specific player:
+The `/chatlog <player> <time> [text] [-privatemessages]` command allows Staff members to look up messages that contain certain text sent by a specific player:
 
 ![/chatlog example](https://i.imgur.com/2VIqSCA.png)
 
@@ -617,12 +745,16 @@ Refer to the [Commands/Admin](/ChatPlugin/ChatPlugin/wiki/Commands#admin) page f
 
 ### Placeholders
 The following placeholders may be used at `chat.log` in the messages' files:
-- `{player}`: player's name
-- `{player_uuid}`: player's UUID
+- `{sender}`: sender's name
+- `{sender_uuid}`: sender's UUID
 - `{rank_id}`: player's rank's ID
 - `{server}`: message's origin server's ID
 - `{world}`: message's origin world's name
-- `{message}`: the message sent
+- `{content}`: the message sent
 - `{date}`: message's date; formattable at `chat.log.message-format.date-format`
 - `{denied}`: if the message has been blocked; formattable at `chat.log.message-format.denied-format`
 - `{deny_chat_reason}`: reason why the message has been blocked or "NULL" if it has not
+
+Additionally, private messages offer two extra placeholders:
+- `{recipient_name}`: recipient's name or "Console" for the console
+- `{recipient_uuid}`: recipient's UUID or [nil UUID](https://wikipedia.org/wiki/Universally_unique_identifier#Special_UUIDs) for the console
