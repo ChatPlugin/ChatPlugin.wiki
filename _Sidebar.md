@@ -20,6 +20,8 @@
           <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#formatted-chat">Formatted chat</a>
           <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#antispam">Antispam</a>
           <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#player-ping">Player ping</a>
+          <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#private-messages">Private messages</a>
+          <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#player-ignore">Player ignore</a>
           <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#hover-info">Hover info</a>
           <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#instant-emojis">Instant emojis</a>
           <br>&emsp;&emsp;<a href="/ChatPlugin/ChatPlugin/wiki/Chat#staff-chat">Staff chat</a>
