@@ -491,7 +491,16 @@ Refer to the [Syntax/Recognized IDs](/ChatPlugin/ChatPlugin/wiki/Syntax#recogniz
   </tr>
 </table>
 
-TODO
+## Setup
+The following snippet of code represents and explains the player ignore's configuration.
+
+```yaml
+chat:
+  # ...private messages' settings...
+  player-ignore:
+    enabled: true # whether to enable or disable this module
+  # ...hover info's settings...
+```
 
 # Hover info
 <table>
