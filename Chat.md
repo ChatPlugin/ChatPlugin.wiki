@@ -502,6 +502,15 @@ chat:
   # ...hover info's settings...
 ```
 
+### `/ignore` command
+The `/ignore <add|remove|clear|list> [player]` command allows  Staff members to communicate with each other across the server:
+
+![/staffchat example](https://i.imgur.com/HbZms1J.png)
+
+Its messages are configurable at `commands.staffchat` in the messages' files.
+
+Refer to the [Commands/Admin](/ChatPlugin/ChatPlugin/wiki/Commands#admin) page for more info.
+
 # Hover info
 <table>
   <tr>
