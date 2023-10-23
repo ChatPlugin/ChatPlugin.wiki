@@ -177,7 +177,7 @@ The plugin currently supports 4 click actions specifiable at `click.action`:
 You can then specify a different value of the click action for every language at `click.values`
 
 #### `disabled-ranks`
-This is just a list that contains IDs of ranks that should not receive the ad when automatically sent by this module. Useful, for example, to not show ads to VIPs.
+This is just a list that contains IDs of ranks that should not receive the ad when automatically sent by this module. Useful, for example, not to show ads to VIPs.
 
 Remember to perform `/chatplugin reload` after applying changes to configuration files.
 
