@@ -125,12 +125,12 @@ bossbars:
     - JUST_NAME
 ```
 
-The `reflection-wither-teleportation` section is used to display bossbars on 1.8 servers. It uses an alternative way to render it which has some limitations due to its nature. It is recommended to not touch its configuration and keep the bossbars' values over 50% if running 1.8, otherwise players may notice invisible withers in the distance. We are currently working to improve this feature.
+The `reflection-wither-teleportation` section is used to display bossbars on 1.8 servers. It uses an alternative way to render it which has some limitations due to its nature. It is recommended not to touch its configuration and keep the bossbars' values over 50% if running 1.8, otherwise players may notice invisible withers in the distance. We are currently working to improve this feature.
 
 Just like for the other modules, you have to specify which placeholder types you wish to use. Refer to the [Placeholders](https://github.com/ChatPlugin/ChatPlugin/wiki/Placeholders) page for more info.
 
 ### Loading bossbar
-Due to how the module works, bossbars are sent once for each configured time interval. To not leave the bossbar blank, the loading bossbar has been introduced. Plus, its animation is really nice.
+Due to how the module works, bossbars are sent once for each configured time interval. To avoid leaving the bossbar blank, the loading bossbar has been introduced. Plus, its animation is really nice.
 
 ```yaml
 bossbars:
