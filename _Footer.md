@@ -1,2 +1,3 @@
 ChatPlugin wiki
+
 test!
