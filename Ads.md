@@ -57,28 +57,6 @@ Ads are clickable text messages displayed in the player's chat. This module prin
         values:
           english: https://discord.gg/psEw7gW
           italian: https://discord.gg/psEw7gW
-    telegram:
-      texts:
-        english: |-
-          &e&lJoin our Telegram group:
-          &b&nask something, we'll respond instantly!
-
-          &7&oClick this message to receive the invitation.
-        italian: |-
-          &e&lEntra nel nostro Telegram:
-          &b&nchiedi qualcosa, risponderemo subito!
-
-          &7&oClicca questo messaggio per ricevere l'invito.
-      hovers:
-        english: '&9[Click here to open the link]'
-        italian: '&9[Clicca qui per aprire il link]'
-      click:
-        action: OPEN_URL
-        values:
-          english: https://t.me/megaproserver
-          italian: https://t.me/megaproserver
-      disabled-ranks:
-      - staff
     store:
       texts:
         english: |-
