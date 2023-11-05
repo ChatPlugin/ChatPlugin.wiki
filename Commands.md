@@ -30,8 +30,12 @@ Command|Aliases|Description|Arguments|Permission(s)|Free version
 
 Command|Aliases|Description|Arguments|Permission(s)|Free version
 -|-|-|-|:-:|:-:
-`/language <language>`<sup><abbr title="This command is only available in the free version.">[?]</abbr></sup>|`languages`, `lang`, `langs`, `locale`|Change your currently displayed language.|<ol><li>`<language>`: new language's ID</li></ol>|`chatplugin.commands.language`|✔
-`/language`<sup><abbr title="This command is only available in the premium version.">[?]</abbr></sup>|`languages`, `lang`, `langs`, `locale`|Open the Languages GUI.||`chatplugin.commands.language`|❌
+`/language <language>`|`languages`, `lang`, `langs`, `locale`|Change your currently displayed language.|<ol><li>`<language>`: new language's ID</li></ol>|`chatplugin.commands.language`|✔<sup><abbr title="This command is only available in the free version.">[?]</abbr></sup>
+`/language`|`languages`, `lang`, `langs`, `locale`|Open the Languages GUI.||`chatplugin.commands.language`|❌<sup><abbr title="This command is only available in the premium version.">[?]</abbr></sup>
+`/whisper <player> <message>`|`message`, `msg`, `tell`, `w`, `dm`|Send a private message to another player.|<ol><li>`<player>`: message's recipient</li><li>`<message>`: message to send</li></ol>|`chatplugin.commands.whisper`<br>`chatplugin.commands.whisper.console` to whisper to the console<br>`chatplugin.commands.vanish` to whisper to vanished players|✔
+`/reply <message>`|`r`|Reply to a private message.|<ol><li>`<message>`: message to send</li></ol>|`chatplugin.commands.reply`<br>`chatplugin.commands.vanish` to reply to vanished players
+`/ignore`|`avoid`|Manage ignored players.||`chatplugin.commands.ignore`|✔
+`/ignore add <player>|`a`|Ignore a player.|<ol></ol>|`chatplugin.commands.ignore.add`|✔
 `/ping [player]`|`pong`, `latency`|Show yours or another player's latency in ms.|<ol><li>`[player]`: player to check</li></ol>|`chatplugin.commands.ping`<br>`chatplugin.commands.ping.others`|✔
 `/rankinfo <player>`|`rinfo`, `rank`|Display info about a player's rank.|<ol><li>`<player>`: player to check</li></ol>|`chatplugin.commands.rankinfo`|✔
 `/playerlist [rank]`|`plist`, `list`, `online`|Display the online players' list.|<ol><li>`[rank]`: rank to check</li></ol>|`chatplugin.commands.playerlist`<br>`chatplugin.commands.vanish` to show vanished players</li></ul>|✔
