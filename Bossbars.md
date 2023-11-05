@@ -125,6 +125,8 @@ bossbars:
     - JUST_NAME
 ```
 
+> **Note:** this module is disabled by default in 1.8.
+
 The `reflection-wither-teleportation` section is used to display bossbars on 1.8 servers. It uses an alternative way to render it which has some limitations due to its nature. It is recommended not to touch its configuration and keep the bossbars' values over 50% if running 1.8, otherwise players may notice invisible withers in the distance. We are currently working to improve this feature.
 
 Just like for the other modules, you have to specify which placeholder types you wish to use. Refer to the [Placeholders](https://github.com/ChatPlugin/ChatPlugin/wiki/Placeholders) page for more info.
