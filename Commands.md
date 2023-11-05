@@ -52,6 +52,7 @@ Command|Aliases|Description|Arguments|Permission(s)|Free version
 Command|Aliases|Description|Arguments|Permission(s)|Free version
 -|-|-|-|:-:|:-:
 `/staffchat [message]`|`schat`, `sc`|Very handy cross-server Staff chat.|<ol><li>`[message]`: message to send (may contain spaces)</li></ul>|`chatplugin.commands.staffchat`|✔
+`/socialspy`|`chatspy`, `ss`|Spy other players' private messages||`chatplugin.commands.socialspy`|✔
 `/iplookup <player`<br>`\|IP address>`|`lookup`, `geolocate`, `ipl`|Perform a lookup of an IP address|<ol><li>`<player\|IP address>`: player or IP address to check</li></ol>|`chatplugin.commands.iplookup`|✔
 `/lastseen <player>`|`seen`, `lastlogout`, `ls`|Check when a player was last seen.|<ol><li>`<player>`: player to check|`chatplugin.commands.lastseen`|✔
 `/clearchat`|`clc`|Clear chat to hide last messages.||`chatplugin.commands.clearchat`<br>`chatplugin.commands.clearchat`<br>`.bypass`<sup><abbr title="Warning: this permission spans across two lines to properly fit inside the table and contains a space in the middle. Careful when you paste it.">[?]</abbr></sup>|✔
