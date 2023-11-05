@@ -144,13 +144,16 @@ This module is obviously one of the most important and it offers a complete solu
           value: '/msg {player} '
         placeholder-types:
         - PLAYER
+        - SERVER
         hovers:
           english: |-
             &ePlayer: &f{player}
+            &eTime: &f{date_hour}
             &ePing: {ping_format} ms
             &d&oClick = send /msg
           italian: |-
             &eGiocatore: &f{player}
+            &eOrario: &f{date_hour}
             &ePing: {ping_format} ms
             &d&oClick = invia /msg
       url:
@@ -458,15 +461,38 @@ chat:
 
 Refer to the [Syntax/Recognized IDs](/ChatPlugin/ChatPlugin/wiki/Syntax#recognized-ids) page to find out the sound IDs specifiable at `sound.id`.
 
+It is possible to configure which antispam checks should be ignored when checking private messages at `bypass-antispam-checks`. The following values may be specified:
+- [`CAPS`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/chat/antispam/DenyChatReason.html#CAPS)
+- [`FLOOD`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/chat/antispam/DenyChatReason.html#FLOOD)
+- [`IP_ADDRESS`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/chat/antispam/DenyChatReason.html#IP_ADDRESS)
+- [`SPAM`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/chat/antispam/DenyChatReason.html#SPAM)
+- [`SWEAR`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/chat/antispam/DenyChatReason.html#SWEAR)
+- [`URL`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/chat/antispam/DenyChatReason.html#URL)
+
+Refer to the table [here](#checks) to find out how these checks work.
 
 ## Commands
 
 ### `/whisper` command
+The `/whisper <player> <message>` command allows players to send private messages to other players and the console.
+
+Its messages are configurable at `commands.whisper` in the messages' files.
+
+Refer to the [Commands/User](/ChatPlugin/ChatPlugin/wiki/Commands#user) page for more info.
 
 ### `/reply` command
+The `/reply <message>` command allows players to reply to private messages.
+
+Its only message is configurable at `commands.reply.not-found` in the messages' files.
+
+Refer to the [Commands/User](/ChatPlugin/ChatPlugin/wiki/Commands#user) page for more info.
 
 ### `/socialspy` command
+The `/socialspy` command allows Staff members to spy online players' private messages.
 
+Its messages are configurable at `commands.socialspy` in the messages' files.
+
+Refer to the [Commands/Admin](/ChatPlugin/ChatPlugin/wiki/Commands#admin) page for more info.
 
 # Player ignore
 <table>
@@ -491,6 +517,8 @@ Refer to the [Syntax/Recognized IDs](/ChatPlugin/ChatPlugin/wiki/Syntax#recogniz
   </tr>
 </table>
 
+This module allows players to ignore other players. This means that they will not receive their (private) messages and that they will not be [@pinged](#player-ping) in the chat.
+
 ## Setup
 The following snippet of code represents and explains the player ignore's configuration.
 
@@ -503,13 +531,11 @@ chat:
 ```
 
 ### `/ignore` command
-The `/ignore <add|remove|clear|list> [player]` command allows  Staff members to communicate with each other across the server:
+The `/ignore <add|remove|clear|list> [player]` command allows players to manage their ignored players.
 
-![/staffchat example](https://i.imgur.com/HbZms1J.png)
+Its messages are configurable at `commands.ignore` in the messages' files.
 
-Its messages are configurable at `commands.staffchat` in the messages' files.
-
-Refer to the [Commands/Admin](/ChatPlugin/ChatPlugin/wiki/Commands#admin) page for more info.
+Refer to the [Commands/User](/ChatPlugin/ChatPlugin/wiki/Commands#user) page for more info.
 
 # Hover info
 <table>
@@ -555,13 +581,16 @@ chat:
         value: '/msg {player} '
       placeholder-types: # read below
       - PLAYER
+      - SERVER
       hovers: # text to display when hovering
         english: |- # main language's translation - required
           &ePlayer: &f{player}
+          &eTime: &f{date_hour}
           &ePing: {ping_format} ms
           &d&oClick = send /msg
         italian: |- # other language's translation - optional
           &eGiocatore: &f{player}
+          &eOrario: &f{date_hour}
           &ePing: {ping_format} ms
           &d&oClick = invia /msg
     url:
