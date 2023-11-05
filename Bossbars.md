@@ -34,6 +34,7 @@ Bossbars are progress bars displayed in the upper part of the player's screen. T
     settings:
       enabled: true
       random-order: false
+      abbreviate-too-long-titles: true
       reflection-wither-teleportation:
         distance: 42.0
         timeout-ms: 250
@@ -117,6 +118,7 @@ bossbars:
   settings:
     enabled: true # whether to enable or disable this module
     random-order: false # whether to use a random order when sending the bossbars
+    abbreviate-too-long-titles: true # whether to abbreviate too long titl...
     reflection-wither-teleportation: # read below
       distance: 42.0
       timeout-ms: 250
