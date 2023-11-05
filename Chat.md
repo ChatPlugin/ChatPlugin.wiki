@@ -459,6 +459,10 @@ chat:
   # ...player ignore's settings...
 ```
 
+At `format` the following placeholders may be specified:
+- `{sender}`: private message's sender
+- `{recipient}`: private message's recipient
+
 Refer to the [Syntax/Recognized IDs](/ChatPlugin/ChatPlugin/wiki/Syntax#recognized-ids) page to find out the sound IDs specifiable at `sound.id`.
 
 It is possible to configure which antispam checks should be ignored when checking private messages at `bypass-antispam-checks`. The following values may be specified:
