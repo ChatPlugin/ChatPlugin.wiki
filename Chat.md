@@ -786,7 +786,7 @@ chat:
 Refer to the [Syntax/Timestamps](/ChatPlugin/ChatPlugin/wiki/Syntax#timestamps) page to find out the timestamp specifiable at `messages-auto-cleaner-period`.
 
 ## `/chatlog` command
-The `/chatlog <player> <time> [text] [-privatemessages]` command allows Staff members to look up messages that contain certain text sent by a specific player:
+The `/chatlog <player> <time> [page] [text] [-privatemessages]` command allows Staff members to look up messages that contain certain text sent by a specific player:
 
 ![/chatlog example](https://i.imgur.com/2VIqSCA.png)
 
