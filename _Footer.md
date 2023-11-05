@@ -4,4 +4,4 @@
 This wiki is currently updated to version 1.9.0.
 <br>Please report any errors, mistakes and misspellings you may find throughout this wiki as described at [Home/Reporting issues](/ChatPlugin/ChatPlugin/wiki#reporting-issues).
 
-Home | Discord | Another thing
+<img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/house.svg" width="15"> <a href="/ChatPlugin/ChatPlugin/wiki/Home">Home</a> | Discord | Another thing
