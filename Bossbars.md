@@ -177,22 +177,22 @@ bossbars:
 Note that `value` and `max-value` accept either fixed values or placeholders that represent a numeric value.
 
 The plugin currently supports 8 colors specifiable at `color`:
-* `BLUE` - displays a blue color; minimum version: 1.9
-* `GREEN` - displays a green color; minimum version: 1.9
-* `PINK` - displays a pink color
-* `PURPLE` - displays a purple color; minimum version: 1.9
-* `RED` - displays a red color; minimum version: 1.9
-* `WHITE` - displays a white color; minimum version: 1.9
-* `YELLOW` - displays a yellow color; minimum version: 1.9
-* `RANDOM` - displays a random color
+* [`BLUE`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#BLUE) - displays a blue color; minimum version: 1.9
+* [`GREEN`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#GREEN) - displays a green color; minimum version: 1.9
+* [`PINK`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#PINK) - displays a pink color
+* [`PURPLE`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#PURPLE) - displays a purple color; minimum version: 1.9
+* [`RED`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#RED) - displays a red color; minimum version: 1.9
+* [`WHITE`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#WHITE) - displays a white color; minimum version: 1.9
+* [`YELLOW`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#YELLOW) - displays a yellow color; minimum version: 1.9
+* [`RANDOM`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarColorAdapter.html#RANDOM) - displays a random color
 
 And it supports 6 styles specifiable at `style`:
-* `SEGMENTED_6` - displays the bossbar split into 6 segments; minimum version: 1.9
-* `SEGMENTED_10` - displays the bossbar split into 10 segments; minimum version: 1.9
-* `SEGMENTED_12` - displays the bossbar split into 12 segments; minimum version: 1.9
-* `SEGMENTED_20` - displays the bossbar split into 20 segments; minimum version: 1.9
-* `SOLID` - displays the bossbar as a solid segment
-* `RANDOM` - displays a random style
+* [`SEGMENTED_6`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarStyleAdapter.html#SEGMENTED_6) - displays the bossbar split into 6 segments; minimum version: 1.9
+* [`SEGMENTED_10`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarStyleAdapter.html#SEGMENTED_10) - displays the bossbar split into 10 segments; minimum version: 1.9
+* [`SEGMENTED_12`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarStyleAdapter.html#SEGMENTED_12) - displays the bossbar split into 12 segments; minimum version: 1.9
+* [`SEGMENTED_20`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarStyleAdapter.html#SEGMENTED_20) - displays the bossbar split into 20 segments; minimum version: 1.9
+* [`SOLID`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarStyleAdapter.html#SOLID) - displays the bossbar as a solid segment
+* [`RANDOM`](https://remigio07.me/chatplugin/javadocs/1.9.0/me/remigio07/chatplugin/api/server/util/adapter/bossbar/BossbarStyleAdapter.html#RANDOM) - displays a random style
 
 Remember to perform `/chatplugin reload` after applying changes to configuration files.
 
