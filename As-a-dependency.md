@@ -81,7 +81,7 @@ depends: [ChatPlugin] # the plugin will load only if ChatPlugin is installed and
 softDepends: [ChatPlugin] # the plugin will load regardless, but after ChatPlugin if it is installed
 ```
 
-Here, you can choose whether to use `depend` or `softdepend`.
+Here, you can choose whether to use `depends` or `softDepends`.
 
 ## Velocity (`velocity-plugin.json`)
 ```json
