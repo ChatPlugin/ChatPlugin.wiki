@@ -102,7 +102,7 @@ This module controls what happens when a player joins and quits the server. It d
       delay-ms: 10000
     account-check:
       enabled: false
-      perform-on-first-join: true
+      perform-on-first-join: false
       timeout-between-checks-ms: 10
       max-time-played: 12h
       punish-commands:
@@ -120,7 +120,7 @@ This module controls what happens when a player joins and quits the server. It d
         enabled: false
         max-accuracy-radius-km: 10
       anti-ban-evading-system:
-        enabled: true
+        enabled: false
         commands:
           english:
           - tempban {player} 30d Ban evading of account {account}. This is an automatic ban. -s
@@ -551,7 +551,7 @@ join-quit-modules:
   # ...suggested version's settings...
   account-check:
     enabled: false # whether to enable or disable this module
-    perform-on-first-join: true # whether a check is performed on first joins
+    perform-on-first-join: false # whether a check is performed on first joins
     timeout-between-checks-ms: 10 # timeout between checks, in milliseconds
     max-time-played: 12h # read below
     punish-commands:
@@ -569,7 +569,7 @@ join-quit-modules:
       enabled: false # whether to compare IP lookups when checking accounts
       max-accuracy-radius-km: 10 # IP lookups' max accuracy radius, in kilometers
     anti-ban-evading-system:
-      enabled: true # whether to automatically ban accounts used to evade bans
+      enabled: false # whether to automatically ban accounts used to evade bans
       commands: # commands performed when an account used to evade a ban is detected
         english:
         - tempban {player} 30d Ban evading of account {account}. This is an automatic ban. -s
@@ -578,6 +578,8 @@ join-quit-modules:
 ```
 
 > **Note:** this module is disabled by default.
+
+If you want the module to check new players' accounts, specify `true` at `perform-on-first-join`. It is recommended to enable this option only in the lobby server if running a multi instance setup.
 
 The `max-time-played` option sets a player's max time played allowed to be considered reliable for a comparison with another account. Refer to the [Syntax/Timestamps](/ChatPlugin/ChatPlugin/wiki/Syntax#timestamps) page to find out the timestamp specifiable. If a player owns two accounts but the time played of one of them exceeds the configured value, it will not be considered an alt account, unless the anti ban evading mode is enabled and the other account is banned.
 
