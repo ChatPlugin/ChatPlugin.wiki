@@ -14,7 +14,7 @@ Version|Bukkit material IDs|Bukkit sound IDs|Sponge material IDs|Sponge sound ID
 1.16|[HelpChat](https://helpch.at/docs/1.16.5/org/bukkit/Material.html)|[HelpChat](https://helpch.at/docs/1.16.5/org/bukkit/Sound.html)|❌|❌
 1.17|[HelpChat](https://helpch.at/docs/1.17.1/org/bukkit/Material.html)|[HelpChat](https://helpch.at/docs/1.17.1/org/bukkit/Sound.html)|❌|❌
 1.18|[HelpChat](https://helpch.at/docs/1.18.2/org/bukkit/Material.html)|[HelpChat](https://helpch.at/docs/1.18.2/org/bukkit/Sound.html)|❌|❌
-1.19|[HelpChat](https://helpch.at/docs/1.19.4/org/bukkit/Material.html)|[HelpChat](https://helpch.at/docs/1.19.4/org/bukkit/Sound.html)|❌|❌
+1.19|[HelpChat](https://helpch.at/docs/1.19.3/org/bukkit/Material.html)|[HelpChat](https://helpch.at/docs/1.19.3/org/bukkit/Sound.html)|❌|❌
 1.20|[SpigotMC](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)|[SpigotMC](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)|❌|❌
 
 <sup>[1]</sup>: Sponge has not published API code (or it is no longer available) for 1.9 versions.
